@@ -4,7 +4,19 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-30)
+## Unreleased (2026-12-12)
+
+<section class="issues">
+
+### Closed Issues
+
+This release closes the following issue:
+
+[#17222](https://github.com/stdlib-js/stdlib/issues/17222)
+
+</section>
+
+<!-- /.issues -->
 
 <section class="commits">
 
@@ -12,6 +24,7 @@
 
 <details>
 
+-   [`4ef8fa5`](https://github.com/stdlib-js/stdlib/commit/4ef8fa5003efbbc43eda13d16573b4577be3389c) - **chore:** fix JavaScript lint errors [(#17385)](https://github.com/stdlib-js/stdlib/pull/17385) _(by yashkakkar3)_
 -   [`150e844`](https://github.com/stdlib-js/stdlib/commit/150e844e77811d4e160f077b40d588a86f061f39) - **bench:** refactor to use string interpolation in `process` [(#11597)](https://github.com/stdlib-js/stdlib/pull/11597) _(by Karan Anand)_
 
 </details>
@@ -24,9 +37,10 @@
 
 ### Contributors
 
-A total of 1 person contributed to this release. Thank you to this contributor:
+A total of 2 people contributed to this release. Thank you to the following contributors:
 
 -   Karan Anand
+-   yashkakkar3
 
 </section>
 
